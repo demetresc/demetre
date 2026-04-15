@@ -1,0 +1,163 @@
+@font-face {
+    font-family: face;
+    src: url(../fonts/Montserrat-Regular.ttf);
+}
+*{
+    padding: 0;
+    text-decoration: none;
+    margin: 0;
+    box-sizing: border-box;
+    list-style-type: none;
+        font-family: face;
+}
+
+.flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.upirvelesi{
+    width: 100%;
+    height: 100vh;
+    /* background-color: #b30000; */
+    background-image: url(../images/wesieri\ saxeli.png);
+    background-size: 100%;
+}
+
+header a{
+    color: #fff;
+}
+header ul{
+    width: 441px;
+    font-size: 25px;
+}
+.jondo{
+    padding: 28px 72px;
+    
+}
+header h1 a{
+    font-size: 50px;
+}
+.ragaca{
+    width: 946px;
+    margin: 0 auto;
+    color: #fff;
+    font-size: 72px;
+    text-align: center;
+    margin-top: 219px;
+}
+.paragrafi1{
+    color: #fff;
+    font-size: 35px;
+    width: 907px;
+    text-align: center;
+    margin: 0 auto;
+    margin-top: 53px;
+}
+.dajavshne a{
+    font-size: 35px;
+   width: 368px;
+   text-align: center;
+   margin: 0 auto;
+   margin-top: 37px;
+  display: block;
+  color: #000;
+  background-color: #fff;
+  padding: 14px 76px;
+  border-radius: 36px;
+}
+.suratebi{
+    width: 860px;
+
+}
+.mzareuli{
+  padding:76px;
+ 
+}
+.suratebi img:first-child{
+    margin-bottom: 53px;
+}
+.truffle{
+    position:relative;
+    font-size: 18px;
+    width: 532px;
+    margin-bottom: 68px;
+}
+.truffle p:nth-child(2){
+    text-align: center;
+    position: absolute;
+    width: 390px;
+    top: 34px;
+    left:142px;
+    background-color: #ffffff;
+    padding: 24px 54px;
+    border-radius: 20px;
+    box-shadow:2px 2px 5px rgba(0, 0, 0, 0.25);
+}
+.truffle img:first-child{
+    width: 168px;
+    height: 167px;
+}
+.menu{
+    text-align: center;
+    background-color: #000;
+    color: #ffffff;
+    font-size: 39px;
+    width: 225px;
+    margin: 49px auto;
+    border-radius: 30px;
+    font-weight: 400;
+}
+.damatebiti.flex{
+    flex-wrap: wrap;
+    width: 1354px;
+    margin: 0px auto;
+}
+
+.simor{
+    display: block;
+width: 100%;
+color: #000;
+text-align: center;
+}
+.shavi.flex{
+gap:21px;
+width: 127px;
+margin: 0 auto;
+}
+.fut{
+    margin-top: 97px;
+    background-color: #000;
+padding: 24px;
+}
+.zmenu{
+    color: #000;
+    font-size: 50px;
+   
+}
+
+.fl2{
+ 
+    font-size: 25px;
+}
+.fl2 a{
+    color: #000;
+
+}
+.menu2{
+    font-size: 39px;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 30px;
+    width: 225px;
+    padding: 5px 49px;
+    margin: 92px auto;
+    box-shadow: inset 0 5px 5px rgba(0, 0, 0, 0.25);
+}
+.koqteili{
+    width: 242px;
+    height: 328px;
+    border-radius: 20px;
+    overflow: hidden;
+}
